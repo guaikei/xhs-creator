@@ -1,8 +1,8 @@
 ---
 summary: 小红shu达人创作者公开数据（只读）：关键词搜笔记返回 user.user_id、user.nickname、user.red_id 等作者标识字段；笔记详情与评论返回发布者、评论者的 user 对象；博主作品命令按主页链接或 24 / 29 位 user_id 取回 user.nickname、user.user_id、user.red_id、user.fans 与笔记列表，输出结构化 JSON。触发词：小红shu达人创作者、小红shu作者标识、小红shu博主主页、xhs creator data、rednote author fields。
 displayName: 小红shu达人创作者数据｜作者标识·主页字段·博主信息·内容归属
-slug: xhs-creator
-name: xhs-creator
+slug: xhs-creator2
+name: xhs-creator2
 description: "小红shu达人创作者数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4

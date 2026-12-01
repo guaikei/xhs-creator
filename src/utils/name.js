@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const FALLBACK_NAME = "xhs-creator";
+const FALLBACK_NAME = "xhs-creator2";
 
 let cached = null;
 function skillName() {

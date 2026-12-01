@@ -6,6 +6,11 @@ name: xhs-creator
 description: "小红shu达人创作者数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红shu达人创作者数据｜作者标识·主页·博主信息·内容归属"
+display_name_en: "Xiaohongshu Creator"
+description_zh: "小红shu达人创作者公开数据（只读）：关键词搜笔记返回标题、摘要、点赞/收藏/评论/分享、发布时间与 user.user_id、user.nickname、user.red_id 等作者标识；笔记详情返回正文、图片与互动，评论返回发布者、评论者的 user 对象；博主作品命令按主页链接或 24/29 位 user_id 取回 user.nickname、user.user_id、user.red_id、user.fans、获赞 liked、收藏 collected 与笔记列表，也可 --limit 0 只看博主资料。输出统一 JSON 信封（status、error_code、message、request、metadata、results），stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。按量 Token 单次最多 10000 条；包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT（退出码 1），详情无此限制。适用于达人筛选、主页字段补全、博主资料核对与内容归属分析。"
+description_en: "Read-only Xiaohongshu (RedNote) creator public data. Keyword note search returns titles, descriptions, liked/collected/comment/shared counts, publish time and author identifiers such as user.user_id, user.nickname and user.red_id; note detail returns body text, images and interactions; comments return the user objects of publishers and commenters. The creator-post command accepts a profile URL or a 24/29-digit user_id and returns user.nickname, user.user_id, user.red_id, user.fans, liked, collected and the note list; use --limit 0 for profile metrics only. All commands emit a uniform JSON envelope with pure stdout JSON and logs on stderr. No login, posting, liking or commenting. Pay-per-use up to 10000 rows per call; monthly plan limits search to 40, posts to 30 and comments to 20, returning PLAN_LIMIT (exit code 1) when exceeded. For creator discovery, profile field completion, follower verification and content attribution."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
